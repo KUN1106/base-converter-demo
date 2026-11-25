@@ -164,7 +164,19 @@ base-converter-demo/
 
 ### 6.2 提交记录
 
-<!-- COMMIT_TABLE -->
+- `9102b39 [组员A] chore: 初始化仓库结构，添加 .gitignore 与 MIT 协议`
+- `4d4da6b [组员D] docs: 提交《项目需求与设计文档》v1.0`
+- `686a301 [组员B] feat(core): 实现四种进制转换算法与步骤生成`
+- `517636c [组员B] test(core): 补充 24 个单元测试，覆盖各转换路径与边界`
+- `3193564 [组员A] Merge pull request #1 from docs/requirements`
+- `5cac06a [组员C] feat(ui): 搭建 Tkinter 界面、步骤导航与画布绘制`
+- `51cc0d0 [组员A] Merge pull request #2 from feature/core-algorithm`
+- `5d111f8 [组员C] docs(ui): 在 README 中补充 Python 版本要求`
+- `f30b223 [组员A] docs: 补充 Windows 双击运行提示`
+- `fc9b5f8 [组员A] Merge branch 'feature/ui-canvas'：解决 README 运行说明的合并冲突`
+- `a8b4834 [组员A] docs(media): 添加概念示意图与 6 张运行截图`
+- `af3f08f [组员A] Merge pull request #4 from feature/docs-media`
+- `d8f5d8f [组员D] docs: 需求文档更新至 v1.2，补充 AI 提示词记录与开发工具脚本`
 
 ### 6.3 Pull Request 记录
 
@@ -232,3 +244,4 @@ Copyright (c) 2026 <你的名字>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy...
 ```
+
