@@ -22,9 +22,10 @@ git clone https://gitee.com/<你的账号>/base-converter-demo.git
 cd base-converter-demo
 
 # 3. 运行主程序
-python main.py
+python main.py   # 需要 Python 3.8 及以上版本
 ```
 
 ## 三、使用说明
 
 （待补充）
+
