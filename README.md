@@ -22,9 +22,10 @@ git clone https://gitee.com/<你的账号>/base-converter-demo.git
 cd base-converter-demo
 
 # 3. 运行主程序
-python main.py
+python main.py   # Windows 下也可以直接双击 main.py
 ```
 
 ## 三、使用说明
 
 （待补充）
+
