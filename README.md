@@ -57,6 +57,22 @@ python -m unittest discover -s tests
 
 预期输出 `Ran 24 tests ... OK`。
 
+### 2.4 打包成 exe（可选）
+
+不想装 Python 也可以直接运行打包好的单文件程序：
+
+| 平台 | 文件 | 说明 |
+|---|---|---|
+| Windows | `进位制转换步骤演示器.exe` | 双击即可运行，约 11 MB，无需安装 Python |
+
+重新打包（需要 `pip install pyinstaller`）：
+
+```bash
+pwsh -File tools/build_exe.ps1
+```
+
+> 说明：PyInstaller 生成的是「单文件」程序，首次启动需要几秒钟解压，属正常现象。
+
 ---
 
 ## 三、使用说明
