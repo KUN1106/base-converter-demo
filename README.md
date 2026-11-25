@@ -193,6 +193,7 @@ base-converter-demo/
 - `a8b4834 [组员A] docs(media): 添加概念示意图与 6 张运行截图`
 - `af3f08f [组员A] Merge pull request #4 from feature/docs-media`
 - `d8f5d8f [组员D] docs: 需求文档更新至 v1.2，补充 AI 提示词记录与开发工具脚本`
+- `4dfdeca [组员A] build: 添加应用图标与 PyInstaller 打包脚本`
 
 ### 6.3 Pull Request 记录
 
