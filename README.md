@@ -210,9 +210,12 @@ base-converter-demo/
 - `fae1d1a [陶坤鹏] Merge pull request #2 from docs/glossary`
 - `8cba1ac [张文婷] docs(test): 补充功能测试报告与界面冒烟测试脚本`
 - `83f72c7 [陶坤鹏] Merge pull request #3 from docs/test-report`
+- `f9b6e7b [陶坤鹏] docs: 按课程要求调整需求与设计文档的结构，README 同步分支与 PR 记录`
+- `ee4f4be [陶坤鹏] docs: 更正设计文档中的课程名称`
 
-> 说明：前 17 条是开发阶段的提交，其中带「Merge pull request」的合并当时在本地完成，没有在代码托管平台上发起 PR；
-> 之后的提交通过平台上的 Pull Request 合并，编号 #1 至 #3 与平台一致，详见 6.3。
+> 说明：前 17 条是开发阶段的提交，其中带「Merge pull request」的合并当时在本地完成，没有在代码托管平台上发起 PR。
+> 之后王天昊、沈延岬、张文婷的改动通过平台上的 Pull Request 合并，编号 #1 至 #3 与平台一致（见 6.3）；
+> 其余提交由项目经理直接提交到 `main`。
 
 ### 6.3 Pull Request 记录
 
@@ -230,7 +233,8 @@ base-converter-demo/
 ### 6.4 一次真实的合并冲突
 
 **冲突现场**：王天昊在 `feature/ui-canvas` 分支修改了 README 的运行命令，加了「需 Python 3.8+」的说明；
-与此同时陶坤鹏在 `main` 上改了同一行，加了「Windows 可双击运行」的提示。合并时 Git 报错：
+与此同时陶坤鹏在 `main` 上改了同一行，加了「Windows 可双击运行」的提示。
+陶坤鹏先执行 `git pull` 同步最新代码，再合并 `feature/ui-canvas` 分支，Git 报错：
 
 ```text
 CONFLICT (content): Merge conflict in README.md
