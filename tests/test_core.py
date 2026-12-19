@@ -71,6 +71,10 @@ class TestDecToBin(unittest.TestCase):
     def test_to_hex(self):
         self.assertEqual(build_conversion("255", 10, 16).text, "FF")
         self.assertEqual(build_conversion("0.5", 10, 16).text, "0.8")
+        # 讲解文字要写明目标进制，不能固定写成「二进制位」
+        notes = [s.note for s in build_conversion("0.5", 10, 16).steps if s.kind == "note"]
+        self.assertTrue(any("十六进制位" in n for n in notes))
+        self.assertFalse(any("二进制位" in n for n in notes))
 
     def test_zero(self):
         r = build_conversion("0", 10, 2)
