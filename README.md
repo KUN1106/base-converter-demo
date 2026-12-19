@@ -136,10 +136,14 @@ base-converter-demo/
 │   ├── make_screenshots.py            # 开发用：自动生成运行截图
 │   ├── make_concept_diagram.py        # 开发用：生成概念示意图
 │   ├── make_icon.py                   # 开发用：生成程序图标
-│   └── build_exe.ps1                  # 开发用：PyInstaller 打包成 exe
+│   ├── build_exe.ps1                  # 开发用：PyInstaller 打包成 exe
+│   └── ui_smoke_test.py               # 测试用：逐项检查界面操作
 ├── assets/                            # 图标源文件
 ├── docs/
 │   ├── concept.png                    # 概念示意图
+│   ├── UI_DESIGN.md                   # 界面设计说明
+│   ├── GLOSSARY.md                    # 术语表
+│   ├── TEST_REPORT.md                 # 功能测试报告
 │   └── screenshots/                   # 运行截图
 ├── Project_Requirements_and_Design.md # 需求与设计文档
 ├── AI_Prompts_Log.md                  # AI 结对编程记录
@@ -175,6 +179,9 @@ base-converter-demo/
 | `feature/core-algorithm` | 四种转换算法与步骤生成 | 金睿玺 |
 | `feature/ui-canvas` | Tkinter 界面与画布绘制 | 王天昊 |
 | `feature/docs-media` | 运行截图与 README 美化 | 陶坤鹏 |
+| `feature/ui-design-notes` | 界面设计说明与浅色外观截图 | 王天昊 |
+| `docs/glossary` | 进位制术语表 | 沈延岬 |
+| `docs/test-report` | 功能测试报告与界面测试脚本 | 张文婷 |
 
 ### 6.2 提交记录
 
@@ -195,15 +202,30 @@ base-converter-demo/
 - `093781a [陶坤鹏] build: 添加应用图标与 PyInstaller 打包脚本，README 补充 exe 运行说明`
 - `2a67235 [陶坤鹏] docs: 同步 README 的提交记录表`
 - `0fe6b66 [陶坤鹏] feat(ui): 界面改版为深色 / 浅色双外观，补充输入出错提示`
+- `7be6262 [陶坤鹏] docs: 设计文档更新至 v1.3，同步新界面的说明、截图与提交记录`
+- `d24d5c7 [陶坤鹏] docs: README 补充仓库地址与访问权限，更正课程名称`
+- `a286aea [王天昊] docs(ui): 补充界面设计说明与浅色外观截图`
+- `6196f42 [陶坤鹏] Merge pull request #1 from feature/ui-design-notes`
+- `b3d6e21 [沈延岬] docs: 新增进位制术语表`
+- `fae1d1a [陶坤鹏] Merge pull request #2 from docs/glossary`
+- `8cba1ac [张文婷] docs(test): 补充功能测试报告与界面冒烟测试脚本`
+- `83f72c7 [陶坤鹏] Merge pull request #3 from docs/test-report`
+
+> 说明：前 17 条是开发阶段的提交，其中带「Merge pull request」的合并当时在本地完成，没有在代码托管平台上发起 PR；
+> 之后的提交通过平台上的 Pull Request 合并，编号 #1 至 #3 与平台一致，详见 6.3。
 
 ### 6.3 Pull Request 记录
 
-| PR | 来源分支 | 审查人 | 结论 |
-|---|---|---|---|
-| #1 | `docs/requirements` → `main` | 陶坤鹏 | 通过，建议补充小数处理说明（已在 v1.1 落实） |
-| #2 | `feature/core-algorithm` → `main` | 陶坤鹏 | 通过，要求补充边界测试（已补 24 个用例） |
-| #3 | `feature/ui-canvas` → `main` | 陶坤鹏 | **有冲突**，见 6.4 |
-| #4 | `feature/docs-media` → `main` | 沈延岬 | 通过 |
+代码托管平台上的 Pull Request 记录如下，三条均已合并到 `main`：
+
+| PR | 发起人 | 内容 | 合并人 | 结论 |
+|---|---|---|---|---|
+| #1 | 王天昊 | `feature/ui-design-notes` → `main`：界面设计说明与浅色外观截图 | 陶坤鹏 | 通过并合并 |
+| #2 | 沈延岬 | `docs/glossary` → `main`：进位制术语表 | 陶坤鹏 | 通过并合并 |
+| #3 | 张文婷 | `docs/test-report` → `main`：功能测试报告与界面测试脚本 | 陶坤鹏 | 通过并合并 |
+
+开发阶段的四次分支合并（需求文档、核心算法、界面、截图）当时在本地完成，没有在平台上发起 PR，
+合并情况保留在提交历史的合并提交中。其中界面分支的合并出现了冲突，处理过程见 6.4。
 
 ### 6.4 一次真实的合并冲突
 
