@@ -199,7 +199,7 @@ def _multiply_steps(frac: Fraction, base: int) -> Tuple[str, List[Step], bool]:
         Step(
             "note",
             "小数部分：乘基取整",
-            f"小数部分每次乘以 {base}，乘出来的**整数部分**就是新的二进制位，"
+            f"小数部分每次乘以 {base}，乘出来的**整数部分**就是新的{BASE_NAME[base]}位，"
             f"剩下的小数部分继续参与下一次乘法。",
             {},
         )
@@ -414,9 +414,6 @@ def build_conversion(text: str, src_base: int, dst_base: int) -> ConversionResul
         total, steps_exp = _expansion_steps(parsed.int_digits, parsed.frac_digits, src_base)
         steps += steps_exp
         int_str, frac_str = _split_decimal(total)
-        if parsed.negative:
-            total = -total
-        _ = total
 
     elif src_base == 2 and dst_base in (8, 16):
         formula = f"{4 if dst_base == 16 else 3} 位一组：二进制 ↔ {BASE_NAME[dst_base]}"
