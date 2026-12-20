@@ -48,19 +48,8 @@ cd base-converter-demo
 python main.py   # 需 Python 3.8+；Windows 下也可直接双击运行
 ```
 
-> **方式二（推荐课堂演示）**：Windows 下无需安装 Python，直接双击本文件夹里的
-> `进位制转换步骤演示器.exe` 即可打开程序（单文件，约 12 MB，首次启动需等待几秒解压）。
-> 该文件由 `tools/build_exe.ps1` 打包生成，体积较大，不放进 Git 仓库。
-
-> 也可以直接双击 `main.py` 运行。若提示缺少 tkinter，请重新安装 Python 并勾选 **tcl/tk** 组件。
-
-### 2.3 运行测试（可选）
-
-```bash
-python -m unittest discover -s tests
-```
-
-预期输出 `Ran 24 tests ... OK`。
+> **方式二**：Windows 下无需安装 Python，直接双击本文件夹里的 `进位制转换步骤演示器.exe` 即可打开程序
+> 该文件由 `tools/build_exe.ps1` 打包生成，体积较大，未放进 Git 仓库。
 
 ---
 
